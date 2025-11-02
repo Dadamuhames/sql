@@ -63,3 +63,9 @@ INSERT INTO orders (order_date, amount, employee_id, customer_id)
 INSERT INTO products (name, price)
     VALUES ('Ноутбук MacBook pro', 85000.00);
 
+INSERT INTO customers (name, city)
+    VALUES ('No orders', 'Москва');
+
+INSERT INTO employees (name, last_name, position, salary, department_id, manager_id)
+    VALUES ('Иван', 'Иванов', 'hight paid non manager', 500000.00, 1, 1);
+
